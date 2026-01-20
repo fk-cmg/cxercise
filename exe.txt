@@ -1,1 +1,1 @@
-这是训练怎么用git连接github库
+这是训练怎么用git连接github
